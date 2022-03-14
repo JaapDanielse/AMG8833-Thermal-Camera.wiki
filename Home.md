@@ -15,7 +15,7 @@ You can load this in the arduino IDE via the menu:
 
 ## VirtualPanel
 The UI component used for this project is (my own) VirtualPanel.
-Because this is not "just" a library but contains an executable too it cannot be installed via the ide BUT must be installed manually:
+Because this is not "just" a library but contains an executable too and therefore it cannot be installed via the ide but must be installed manually:
 * **Download** the **VirtualPanel** release zip https://github.com/JaapDanielse/VirtualPanel/releases (V1.5.0 or later).
 * Open the zip and **add** the **VirtualPanel and ArduinoPort** folders **to** the **Documents\Arduino\libraries** folder
 * Add the VirtualPanelExe folder to the **Documents\Arduino** folder
