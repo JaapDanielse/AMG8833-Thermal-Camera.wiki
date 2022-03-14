@@ -1,5 +1,12 @@
 # AMG8833 Thermal Camera
 
+## Schematics
+### Uno
+![AMG8833 UNO connectionsS](https://user-images.githubusercontent.com/21175753/158210401-bb462af0-737f-468e-88f2-032caf45d90a.jpg)
+### Nano
+![AMG8833 NANO connectionsS](https://user-images.githubusercontent.com/21175753/158210430-1b1146aa-1ac0-45db-93a9-dd597b240b15.jpg)
+
+
 
 ## Installing 
 
