@@ -1,10 +1,21 @@
 # AMG8833 Thermal Camera
+Intrigued by thermal imaging I searched for something affordable and found the AMG8833 module on Aliexpress for about $25. It has a resolution of
+only 8 x 8 pixels but with interpolation it is good enough for some experimenting. Camera modules with higher resolutions have much higher price tags 
+and a bit out of my "I just want to play with this" budget. A similar module can be found on Sparkfun and Adafruit but with a higher price tag.
+
+After receiving the module I hooked it up to a UNO (just 4 wires) loaded a AMG8833 library, started the main example and it worked!
+
+
+
+
+
+
 
 ## Schematics
 ### Uno
-![AMG8833 UNO connectionsS](https://user-images.githubusercontent.com/21175753/158210401-bb462af0-737f-468e-88f2-032caf45d90a.jpg)
+![AMG8833 UNO connections](https://user-images.githubusercontent.com/21175753/158210401-bb462af0-737f-468e-88f2-032caf45d90a.jpg)
 ### Nano
-![AMG8833 NANO connectionsS](https://user-images.githubusercontent.com/21175753/158210430-1b1146aa-1ac0-45db-93a9-dd597b240b15.jpg)
+![AMG8833 NANO connections](https://user-images.githubusercontent.com/21175753/158210430-1b1146aa-1ac0-45db-93a9-dd597b240b15.jpg)
 
 
 
