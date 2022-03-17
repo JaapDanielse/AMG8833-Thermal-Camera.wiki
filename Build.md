@@ -34,7 +34,11 @@ Because VirtualPanel is not "just" a library but contains an executable too and 
 You can add VirtualPanel to start by right clicking and selecting "Pin to Start" then start from Start.<br>
 Or start by double clicking the the VirtualPanel.exe file directly.<br>
 
-
+## Schematics
+### Uno
+![AMG8833 UNO connections](https://user-images.githubusercontent.com/21175753/158210401-bb462af0-737f-468e-88f2-032caf45d90a.jpg)
+### Nano
+![AMG8833 NANO connections](https://user-images.githubusercontent.com/21175753/158210430-1b1146aa-1ac0-45db-93a9-dd597b240b15.jpg)
  
 
 
