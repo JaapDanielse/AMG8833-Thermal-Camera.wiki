@@ -1,4 +1,7 @@
 # AMG8833 Thermal Camera
+
+
+
 Intrigued by thermal imaging I searched for something affordable and found the AMG8833 module on Aliexpress for about $25. It has a resolution of
 only 8 x 8 pixels but with interpolation it is good enough for some experimenting. Camera modules with higher resolutions have much higher price tags 
 and a bit out of my "I just want to play with this" budget. A similar module can be found on Sparkfun and Adafruit but with a higher price tag.
