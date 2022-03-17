@@ -1,4 +1,4 @@
-AMG8833 Thermal Camera
+# AMG8833 Thermal Camera
 
 
 
@@ -18,7 +18,7 @@ The module can be hooked up to an UNO (just 4 wires) to retrieve the temperature
 
 
 
-## VirtualPanel
+### VirtualPanel
 Part of my intend with this project was to demonstrate the use of VirtualPanel (also built by me) as control and display functionality.
 VirtualPanel is designed as a generic UI for for microcontrollers / Arduino's to support experimenting and prototyping.
 There is no need to program anything on the Windows side. Writing only Arduino code it is easy to setup control over experiments.
