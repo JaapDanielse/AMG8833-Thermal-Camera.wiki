@@ -2,17 +2,12 @@
 The AMG8833 Grid-EYE is a low cost infrared sensor array developed by Panasonic.
 For use with microcontrollers it is integrated in a module with level shifters and voltage regulator allowing 3 - 5v power and data.
 The sensor has only 64 (8x8) pixels, which is not much but enough for experiments and simple use ant it is cheap.
-I bought my module from Aliexpress for around $25,- but there are similar modules from Sparkfun and Adafruit although a bit more expensive.
+I bought my module from Aliexpress for around $25,- similar modules are available from Sparkfun and Adafruit although a bit more expensive.
 
-To keep things simple and cheap I started
+To keep things simple and cheap I started by hooking it up to a UNO (just 4 wires) loaded a AMG8833 library, started the temperatureMatrix example
+and was in business.
 
 
-
-Intrigued by thermal imaging I searched for something affordable and found the AMG8833 module on Aliexpress for about $25. It has a resolution of
-only 8 x 8 pixels but with interpolation it is good enough for some experimenting. Camera modules with higher resolutions have much higher price tags 
-and a bit out of my "I just want to play with this" budget. A similar module can be found on Sparkfun and Adafruit but with a higher price tag.
-
-After receiving the module I hooked it up to a UNO (just 4 wires) loaded a AMG8833 library, started the main example and it worked!
 
 
 
