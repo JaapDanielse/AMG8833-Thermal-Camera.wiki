@@ -1,6 +1,8 @@
+AMG8833 Thermal Camera
 
 
-## AMG8833 Module
+
+### AMG8833 Module
 The AMG8833 Grid-EYE is a low cost infrared sensor array developed by Panasonic.
 For use with microcontrollers it is integrated in a module with level shifters and voltage regulator allowing 3 - 5v power and data.
 
@@ -11,7 +13,7 @@ I bought my module from Aliexpress for around $25,- similar modules are availabl
 
 The module can be hooked up to an UNO (just 4 wires) to retrieve the temperature data. 
 
-## Malpero AMG8833 library
+### Melopero AMG8833 library
 
 
 
