@@ -14,7 +14,8 @@ I bought my module from Aliexpress for around $25,- similar modules are availabl
 The module can be hooked up to an UNO (just 4 wires) to retrieve the temperature data. 
 
 ### Melopero AMG8833 library
-
+Searching in the Arduino IDE library manager I found 3 AMG8833 libraries and chose randomly the Melopero.
+It has a few quirks but works fine for this project. 
 
 
 
