@@ -7,7 +7,7 @@
 
 
 ![AMG8833 Thermal Camera](https://user-images.githubusercontent.com/21175753/159079846-f2b0f8bf-9cb6-48d2-80ee-07c205a3326e.jpg)
-![AMG8833 Thermal Camera collage](https://user-images.githubusercontent.com/21175753/159081482-a0a937b9-f7d5-472f-9bcc-ea382f01974e.jpg)
+![AMG8833 collage](https://user-images.githubusercontent.com/21175753/159090883-eec69e9e-5547-46f5-ae96-b924ae71d30c.jpg)
 <br>
 
 
