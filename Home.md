@@ -4,6 +4,9 @@ A very cheap and extremely easy to setup thermal imaging camera.<br>
 ![AMG8833 Thermal Camera](https://user-images.githubusercontent.com/21175753/159079846-f2b0f8bf-9cb6-48d2-80ee-07c205a3326e.jpg)
 ![AMG8833 Thermal Camera collage](https://user-images.githubusercontent.com/21175753/159081482-a0a937b9-f7d5-472f-9bcc-ea382f01974e.jpg)
 <br>
+![AMG8833 connections](https://user-images.githubusercontent.com/21175753/159087075-a1b09866-48e1-4f50-ad1e-b32ae371c98c.png)<br>
+
+
 
 ### AMG8833 Module
 The AMG8833 Grid-EYE is a low cost infrared sensor array developed by Panasonic.
