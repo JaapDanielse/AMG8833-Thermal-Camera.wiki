@@ -1,18 +1,26 @@
+There is not much building required, just a few steps to setup the needed components
 
+* Download the AMG8833 Thermal Camera sketch
+* Connect the module (see schematics)
+* Install the Melopero AMG8833 library
+* Download and install VirtualPanel
+* Compile and upload
+* Start VirtualPanel
+* Tada!
+
+_Details on each of the steps below._
 
 ## Schematics
-### Uno
 
- ![AMG8833 UNO connections](https://user-images.githubusercontent.com/21175753/158210401-bb462af0-737f-468e-88f2-032caf45d90a.jpg)
+### Uno
+![AMG8833 UNO connections](https://user-images.githubusercontent.com/21175753/158210401-bb462af0-737f-468e-88f2-032caf45d90a.jpg)
+Uno schematics
 
 ### Nano
+![AMG8833 NANO connections](https://user-images.githubusercontent.com/21175753/158210430-1b1146aa-1ac0-45db-93a9-dd597b240b15.jpg)
+Nano schematics
 
- ![AMG8833 NANO connections](https://user-images.githubusercontent.com/21175753/158210430-1b1146aa-1ac0-45db-93a9-dd597b240b15.jpg)
-
-
-
-
-## Installing 
+## Installing software components
 
 ### Melopero_AMG8833 Library
 This project uses the Melopero AMG8833 library: [https://github.com/melopero/Melopero_AMG8833](https://github.com/melopero/Melopero_AMG8833)<br>
@@ -38,15 +46,4 @@ Because VirtualPanel is not "just" a library but contains an executable too and 
 
 You can add VirtualPanel to start by right clicking and selecting "Pin to Start" then start from Start.<br>
 Or start by double clicking the the VirtualPanel.exe file directly.<br>
-
-## Schematics
-### Uno
-![AMG8833 UNO connections](https://user-images.githubusercontent.com/21175753/158210401-bb462af0-737f-468e-88f2-032caf45d90a.jpg)
-### Nano
-![AMG8833 NANO connections](https://user-images.githubusercontent.com/21175753/158210430-1b1146aa-1ac0-45db-93a9-dd597b240b15.jpg)
- 
-
-
-
-
 
