@@ -16,13 +16,7 @@ The schematics below show the connection to the UNO. A similar setup can be made
 ![AMG8833 UNO connections](https://user-images.githubusercontent.com/21175753/158210401-bb462af0-737f-468e-88f2-032caf45d90a.jpg)<br>
 _Uno schematics_
 
-### Nano
-![AMG8833 NANO connections](https://user-images.githubusercontent.com/21175753/158210430-1b1146aa-1ac0-45db-93a9-dd597b240b15.jpg)<br>
-_Nano schematics_
-
-## Installing software components
-
-### Melopero_AMG8833 Library
+## Melopero_AMG8833 Library
 This project uses the Melopero AMG8833 library: [https://github.com/melopero/Melopero_AMG8833](https://github.com/melopero/Melopero_AMG8833)<br>
 Which handles the communication to and from the AMG8833 module.
 You can load this in the arduino IDE via the menu: 
@@ -33,8 +27,7 @@ You can load this in the arduino IDE via the menu:
 
 ![Melopero Install](https://user-images.githubusercontent.com/21175753/158177315-b2878026-fbd2-4457-8721-71bf2f360940.jpg)<br>
 
-
-### VirtualPanel
+## VirtualPanel
 The UI component used for this project is (my own) VirtualPanel.
 It is intended as a generic UI for Arduino experiments and prototyping so it can be used for much more than just this project. 
 See the VirtualPanel documentation: [https://github.com/JaapDanielse/VirtualPanel/wiki](https://github.com/JaapDanielse/VirtualPanel/wiki) <br>
@@ -47,3 +40,5 @@ Because VirtualPanel is not "just" a library but contains an executable too and 
 You can add VirtualPanel to start by right clicking and selecting "Pin to Start" then start from Start.<br>
 Or start by double clicking the the VirtualPanel.exe file directly.<br>
 
+## AMG8833_ThermalCamera sketch
+Download the 
