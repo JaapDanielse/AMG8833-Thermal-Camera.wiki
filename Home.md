@@ -1,4 +1,6 @@
 # AMG8833 Thermal Camera
+A very cheap and extremely easy to setup thermal imaging camera.<br>
+![AMG8833 Thermal Camera](https://user-images.githubusercontent.com/21175753/159079846-f2b0f8bf-9cb6-48d2-80ee-07c205a3326e.jpg)<br>
 
 
 
