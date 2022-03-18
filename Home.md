@@ -13,16 +13,17 @@ I bought my module from Aliexpress for around $25,- similar modules are availabl
 
 The module can be hooked up to an UNO (just 4 wires) to retrieve the temperature data. 
 
-### Melopero AMG8833 library
+### AMG8833 library
 Searching in the Arduino IDE library manager I found 3 AMG8833 libraries and chose randomly the Melopero.
 It has a few quirks but works fine for this project. 
 
-### VirtualPanel
-Part of my intend with this project was to demonstrate the use of VirtualPanel (also built by me) as control and display functionality.
-VirtualPanel is designed as a generic UI for for microcontrollers / Arduino's to support experimenting and prototyping.
-There is no need to program anything on the Windows side. Writing only Arduino code it is easy to setup control over experiments.
+### Display and control
+For display and control i chose VirtualPanel which is another project of mine.
+Part of my intend with this project was see if VirtualPanel could cope with this type of data.
+VirtualPanel is designed as a generic UI for use with Arduino IDE progammed microcontrollers to support experimenting and prototyping.
+There is no need to program anything on the Windows side. Writing only relatively simple Arduino code is all it takes.
 With the Melopero temperatureMatrix example as a starting point I was able to create a basic working camera in less than an hour.
-However after this flying start I spent quite some time in improving things.
+After reaching this point I spent (to be honest) a multitude of this time in refining and improving.
 
 ### Interpolation
 One of the biggest improvements was improving the image output by interpolating between the measured points.
