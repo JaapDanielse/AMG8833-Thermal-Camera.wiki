@@ -26,8 +26,13 @@ With the Melopero temperatureMatrix example as a starting point I was able to cr
 After reaching this point I spent (to be honest) a multitude of this time in refining and improving.
 
 ### Interpolation
-One of the biggest improvements was improving the image output by interpolating between the measured points.
-This unfortunately shows a current weakness of 
+The sensors 8 x 8 pixels is not an abundance. I however found lots of examples of it using interpolation.
+I created a very simple implementation of this going to 29 x 29 pixels (3 interpolated pixels between the measured ones).
+This was surprisingly a big improvement but as a consequence the frame rate dropped significantly from about 10fps to 1fps.
+This is largely to blame on the limited processing power of the UNO and the VirtualPanel protocol being not (yet) optimized for streaming data.
+On the plus side I could set the sensor in its 1fps mode which implements a rolling average.
+
+
 
 
 
