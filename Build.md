@@ -11,14 +11,14 @@ There is not much building required, just a few steps to setup the needed compon
 _Details on each of the steps below._
 
 ## Schematics
+The schematics below show the connection to the UNO. A similar setup can be made for other boards.
 
-### Uno
-![AMG8833 UNO connections](https://user-images.githubusercontent.com/21175753/158210401-bb462af0-737f-468e-88f2-032caf45d90a.jpg)
-Uno schematics
+![AMG8833 UNO connections](https://user-images.githubusercontent.com/21175753/158210401-bb462af0-737f-468e-88f2-032caf45d90a.jpg)<br>
+_Uno schematics_
 
 ### Nano
-![AMG8833 NANO connections](https://user-images.githubusercontent.com/21175753/158210430-1b1146aa-1ac0-45db-93a9-dd597b240b15.jpg)
-Nano schematics
+![AMG8833 NANO connections](https://user-images.githubusercontent.com/21175753/158210430-1b1146aa-1ac0-45db-93a9-dd597b240b15.jpg)<br>
+_Nano schematics_
 
 ## Installing software components
 
