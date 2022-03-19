@@ -36,12 +36,14 @@ The hold button is a VirtualPanel native button. It prevents graph data being re
 
 ### Save image
 The save button is a VirtualPanel native button. It saves whatever is displayed in the graph pane to a png image.
-The 
+The png file is created via a dialog. If no (new) name is entered if existent the previous file is overwritten.
 
-### Info screen
+### Info
+The Info button controls the view of the VirtualPanel Info panel. The content of this is written from the camera application it contains basic control info and a link tho this page.
 
 ### Thermistor reference temperature
+The sensor has a thermistor that measures the sensor temperature. This value is displayed on the main screen. The thermistor temperature is used in the sensor to determine the values measured. 
 
-<br>
+For additional information see: [Panasonic AMG8833 Grid EYE documentation](https://industry.panasonic.eu/nl/components/sensors/industrial-sensors/grid-eye/amg88xx-high-performance-type/amg8833-amg8833)
 
 
