@@ -1,12 +1,16 @@
 # AMG8833 Thermal Camera
+![AMG8833 collage](https://user-images.githubusercontent.com/21175753/159131117-5aaae705-8b55-42d4-9f53-36839f0636bc.png)
+<br>
+<br>
 ![AMG8833 thermal camera control](https://user-images.githubusercontent.com/21175753/159131100-6bcda65a-ab63-4fcf-86b9-08cd7b7dbd5d.png)<br>
 <br>
-<br>
-<br>
+## Reference
+### scale
+A key item in the camera function is the mapping of temperature to color.
+A series of colors have been selected
 
 
-
-![AMG8833 collage](https://user-images.githubusercontent.com/21175753/159131117-5aaae705-8b55-42d4-9f53-36839f0636bc.png)
+### Thermistor reference 
 <br>
 
 
