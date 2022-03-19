@@ -18,7 +18,9 @@ https://github.com/JaapDanielse/AMG8833-Thermal-Camera/releases
 The schematics below show the connection to the UNO. A similar setup can be made for other boards.
 
 ![AMG8833 UNO connections](https://user-images.githubusercontent.com/21175753/158210401-bb462af0-737f-468e-88f2-032caf45d90a.jpg)<br>
-_Uno schematics_
+_Uno schematics_<br>
+* Connect the Sensor as described
+
 
 ## Melopero_AMG8833 Library
 This project uses the Melopero AMG8833 library: [https://github.com/melopero/Melopero_AMG8833](https://github.com/melopero/Melopero_AMG8833)<br>
@@ -45,11 +47,11 @@ You can add VirtualPanel to start by right clicking and selecting "Pin to Start"
 Or start by double clicking the the VirtualPanel.exe file directly.<br>
 
 ## Compile
-Open the AMG8833_ThermalCamera sketch in the Arduino IDE compile and upload to your microcontroller
+* Open the AMG8833_ThermalCamera sketch in the Arduino IDE compile and upload to your microcontroller
 
 ## Start VirtualPanel
-Start the VirtualPanel executable as dicribed. 
-The panel will automatically search for the arduino used and connect to it as soon as it's found.
+* Start the VirtualPanel executable as dicribed. 
+* The panel will automatically search for the arduino used and connect to it as soon as it's found.
 
 Have fun!
 
