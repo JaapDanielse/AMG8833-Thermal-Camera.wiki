@@ -11,7 +11,7 @@ There is not much building required, just a few steps to setup the needed compon
 _Details on each of the steps below._
 
 ## Download the AMG8833_ThermalCamera sketch
-Download the AMG8833_ThermalCamera sketch from the GitHub release page: ![AMG8833-Thermal-Camera/releases](https://github.com/JaapDanielse/AMG8833-Thermal-Camera/releases)
+Download the AMG8833_ThermalCamera sketch from the GitHub release page: https://github.com/JaapDanielse/AMG8833-Thermal-Camera/releases
 
 ## Schematics
 The schematics below show the connection to the UNO. A similar setup can be made for other boards.
