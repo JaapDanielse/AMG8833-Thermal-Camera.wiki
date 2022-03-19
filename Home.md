@@ -1,8 +1,6 @@
 # AMG8833 Thermal Camera
-![AMG8833 collage](https://user-images.githubusercontent.com/21175753/159131117-5aaae705-8b55-42d4-9f53-36839f0636bc.png)
+![AMG8833 collageS](https://user-images.githubusercontent.com/21175753/159139045-22b430cf-23b4-422e-9d36-c9f60b601df4.jpg)
 <br>
-
-
 
 ### AMG8833 Module
 The AMG8833 Grid-EYE is a low cost infrared sensor array developed by Panasonic.
