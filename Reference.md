@@ -1,5 +1,5 @@
-# Manual
-_AMG8833_ThermalCamera_
+# AMG8833 Thermal Camera reference
+_AMG8833_ThermalCamera.ino_
 <br>
 ![AMG8833 thermal camera control](https://user-images.githubusercontent.com/21175753/159131100-6bcda65a-ab63-4fcf-86b9-08cd7b7dbd5d.png)<br>
 <br>
