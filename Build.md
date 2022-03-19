@@ -10,6 +10,9 @@ There is not much building required, just a few steps to setup the needed compon
 
 _Details on each of the steps below._
 
+## Download the AMG8833_ThermalCamera sketch
+Download the AMG8833_ThermalCamera sketch from the GitHub release page: ![AMG8833-Thermal-Camera/releases](https://github.com/JaapDanielse/AMG8833-Thermal-Camera/releases)
+
 ## Schematics
 The schematics below show the connection to the UNO. A similar setup can be made for other boards.
 
@@ -40,5 +43,14 @@ Because VirtualPanel is not "just" a library but contains an executable too and 
 You can add VirtualPanel to start by right clicking and selecting "Pin to Start" then start from Start.<br>
 Or start by double clicking the the VirtualPanel.exe file directly.<br>
 
-## AMG8833_ThermalCamera sketch
-Download the 
+## Compile
+Open the AMG8833_ThermalCamera sketch in the Arduino IDE compile and upload to your microcontroller
+
+## Start VirtualPanel
+Start the VirtualPanel executable as dicribed. 
+The panel will automatically search for the arduino used and connect to it as soon as it's found.
+
+Have fun!
+
+
+
