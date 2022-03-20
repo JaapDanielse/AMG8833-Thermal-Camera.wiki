@@ -18,9 +18,9 @@ Searching in the Arduino IDE library manager I found 3 AMG8833 libraries and cho
 It has a few quirks but works fine for this project. 
 
 ### Display and control
-For display and control i chose VirtualPanel which is another project of mine.
+For display and control I chose VirtualPanel which is another project of mine.
 Part of my intend with this project was see if VirtualPanel could cope with this type of data.
-VirtualPanel is designed as a generic UI for use with Arduino IDE progammed microcontrollers to support experimenting and prototyping.
+VirtualPanel is designed as a generic UI for use with Arduino IDE programmed microcontrollers to support experimenting and prototyping.
 There is no need to program anything on the Windows side. Writing only relatively simple Arduino code is all it takes.
 With the Melopero temperatureMatrix example as a starting point I was able to create a basic working camera in less than an hour.
 After reaching this point I spent (to be honest) a multitude of this time in refining and improving.
@@ -32,6 +32,8 @@ This was surprisingly a big improvement but as a consequence the frame rate drop
 This is largely to blame on the limited processing power of the UNO and the VirtualPanel protocol being not (yet) optimized for streaming data.
 On the plus side I could set the sensor in its 1fps mode which implements a rolling average.
 
+Manual/Quick reference: https://github.com/JaapDanielse/AMG8833-Thermal-Camera/wiki/Build
+Building instructions: https://github.com/JaapDanielse/AMG8833-Thermal-Camera/wiki/Reference
 
 
 
