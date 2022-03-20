@@ -32,8 +32,9 @@ This was surprisingly a big improvement but as a consequence the frame rate drop
 This is largely to blame on the limited processing power of the UNO and the VirtualPanel protocol being not (yet) optimized for streaming data.
 On the plus side I could set the sensor in its 1fps mode which implements a rolling average.
 
-Manual/Quick reference: https://github.com/JaapDanielse/AMG8833-Thermal-Camera/wiki/Build
-Building instructions: https://github.com/JaapDanielse/AMG8833-Thermal-Camera/wiki/Reference
+Manual/Quick reference: https://github.com/JaapDanielse/AMG8833-Thermal-Camera/wiki/Reference<br>
+Building instructions: https://github.com/JaapDanielse/AMG8833-Thermal-Camera/wiki/Build<br>
+
 
 
 
