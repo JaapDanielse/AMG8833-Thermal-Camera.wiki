@@ -6,7 +6,7 @@
 The AMG8833 Grid-EYE is a low cost infrared sensor array developed by Panasonic.
 For use with microcontrollers it is integrated in a module with level shifters and voltage regulator allowing 3 - 5v power and data.
 
-The sensor has only 64 (8x8) pixels, which is not much but enough for experiments and simple use ant it is cheap.
+The sensor has only 64 (8x8) pixels, which is not much but enough for experiments, simple to work with and it is cheap.
 I bought my module from Aliexpress for around $25,- similar modules are available from Sparkfun and Adafruit although a bit more expensive.
 
 ![AMG8833 Module](https://user-images.githubusercontent.com/21175753/158844442-bd256e38-717b-4955-880f-cdb984d5dce2.jpg)
@@ -31,6 +31,8 @@ I created a very simple implementation of this going to 29 x 29 pixels (3 interp
 This was surprisingly a big improvement but as a consequence the frame rate dropped significantly from about 10fps to 1fps.
 This is largely to blame on the limited processing power of the UNO and the VirtualPanel protocol being not (yet) optimized for streaming data.
 On the plus side I could set the sensor in its 1fps mode which implements a rolling average.
+From the first implementation I created a more generic one which is used for both 29 x 29 pixels and 64 x 64 pixels (which is the maximum achievable).
+The latter is unfortunately quite slow.
 
 **Manual/Quick reference:** https://github.com/JaapDanielse/AMG8833-Thermal-Camera/wiki/Reference<br>
 **Building instructions:** https://github.com/JaapDanielse/AMG8833-Thermal-Camera/wiki/Build<br>
