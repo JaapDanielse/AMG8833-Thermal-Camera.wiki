@@ -70,6 +70,7 @@ This position can be changed in still mode to select any measured point in the d
 ![PanelOneGraphImage  inerp 64x64 circle](https://user-images.githubusercontent.com/21175753/162574525-33025bf7-5812-4494-a42f-bda99356a3f3.png)<br>
 _circle in a selected position (still mode)_<br>
 
+
 ### hold
 The hold button is a VirtualPanel native button. It prevents graph data being rendered on the graph pane. It does not stop the data being sent. 
 To retrieve a single static image use still mode instead.
