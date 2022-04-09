@@ -29,7 +29,7 @@ After reaching this point I spent (to be honest) a multitude of this time in ref
 The sensors 8 x 8 pixels is not an abundance. I however found lots of examples of it using interpolation.
 I created a very simple implementation of this going to 29 x 29 pixels (3 interpolated pixels between the measured ones).<br>
 <br>
-![AMG8833 interpolationS](https://user-images.githubusercontent.com/21175753/162575050-dcfc89eb-03f5-4ecf-a026-2311060fdc3d.jpg)<br>
+![AMG8833 interpolationS](https://user-images.githubusercontent.com/21175753/162575108-b1f8c7d7-3b4d-46a5-ba46-a8488ad8bfdf.jpg)<br>
 _Interpolation strategy_<br>
 
 This was surprisingly a big improvement but as a consequence the frame rate dropped significantly from about 10fps to 1fps.
