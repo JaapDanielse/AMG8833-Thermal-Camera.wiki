@@ -21,28 +21,36 @@ The scale ▲ and scale ▼ buttons set the temperature for the top of the scale
 The Info button controls the view of the VirtualPanel Info panel. The content of this is written from the camera application it contains basic control info and a link to this wiki page.
 
 ### mirror
-Controls the horizontal display direction. Applies to all image modes and also works in still mode.
+Controls the horizontal display direction. Applies to all image modes and also works in still mode.<br>
 ![PanelOneGraphImage-still normal](https://user-images.githubusercontent.com/21175753/162573600-03d3c458-fe7b-40ce-82bc-b0f7fc09c0f1.png)
 ![PanelOneGraphImage-still mirror](https://user-images.githubusercontent.com/21175753/162573601-b149ade4-55fe-4023-9b91-ad43a05044b9.png)
+_left normal - right mirror_<br>
 
+A green led indicates mirror is on.<br>
 
 
 ### raw 8x8
 Raw 8x8 pixel image mode. In raw mode only the temperatures measured directly by the sensor are displayed in a 8x8 pixel format.
-In this mode about 10 frames per second can be shown. The values read from the sensor are unfiltered and can show noise.
+In this mode about 10 frames per second can be shown. The values read from the sensor are unfiltered and can show noise.<br>
+![PanelOneGraphImage raw 8x8](https://user-images.githubusercontent.com/21175753/162573722-f24fd829-68a3-454d-8bab-477945bbbb37.png)<br>
 
 ### interp 29x29
 Interpolated 29x29 pixel mode. In this interpolated mode the temperatures measured by the sensor are interpolated by the microcontroller to scale up to 29x29 pixels.
 As a result more calculations are needed and more pixels need to be written to the panel. This results in a slower framerate of about 1fps.
-At the same time this allows to use the sensors average functionality creating a rolling average over 10 measurements (for each pixel).
+At the same time this allows to use the sensors average functionality creating a rolling average over 10 measurements (for each pixel).<br>
+![PanelOneGraphImage-still normal](https://user-images.githubusercontent.com/21175753/162573600-03d3c458-fe7b-40ce-82bc-b0f7fc09c0f1.png)<br>
 
 ### Interpolated 64x64 image mode
 Interpolated 64x64 image mode. In this interpolated mode the temperatures measured by the sensor are interpolated by the microcontroller to scale up to 64x64 pixels. The result is of course a more fine grained picture but also a slower rendering which drops to about 0.25 fps (1 frame per 4 seconds)<br>
+![PanelOneGraphImage  inerp 64x64](https://user-images.githubusercontent.com/21175753/162573785-dd8cd162-5b99-4487-a42c-21b420159d9a.png)<br>
 
 ### Still
+Still mode retrieves one image and freezes image retrieval. This image can be rendered in all image modes and in mirror mode. Since rendering may take some time this is indicated by a orange led. When rendering is complete the led becomes green.<br>
 
+**Point-click**
+During still the image can be clicked to show the temperature on the clicked position. In interpolation modes the nearest measured point is selected and displayed. The measured temperature is displayed below the scale in yellow preceded by a circle. 
 
-
+### power on/off
 
 
 
