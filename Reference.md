@@ -5,7 +5,7 @@ _AMG8833_ThermalCamera.ino_
 <br>
 ## Reference
 ### thermistor ref.
-The sensor has a thermistor that measures the sensor (abmbient) temperature. This value is displayed on the main screen. The thermistor temperature is used in the sensor to determine the values measured. The accuracy of measurements is dependent on this temperature. See: the Panasonic documentation.
+The sensor has a thermistor that measures the sensor (abmbient) temperature. This value is displayed on the main screen. The thermistor temperature is used in the sensor to determine the values measured. The accuracy of measurements is dependent on this temperature. _See: Panasonic documentation linked below_.
 
 ### scale △▽
 Set the _bottom_ temperature of the temperature / color scale.
@@ -23,7 +23,7 @@ The Info button controls the view of the VirtualPanel Info panel. The content of
 ### mirror
 Controls the horizontal display direction. Applies to all image modes and also works in still mode.<br>
 ![PanelOneGraphImage-still normal](https://user-images.githubusercontent.com/21175753/162573600-03d3c458-fe7b-40ce-82bc-b0f7fc09c0f1.png)
-![PanelOneGraphImage-still mirror](https://user-images.githubusercontent.com/21175753/162573601-b149ade4-55fe-4023-9b91-ad43a05044b9.png)
+![PanelOneGraphImage-still mirror](https://user-images.githubusercontent.com/21175753/162573601-b149ade4-55fe-4023-9b91-ad43a05044b9.png)<br>
 _left normal - right mirror_<br>
 
 A green led indicates mirror is on.<br>
@@ -51,52 +51,28 @@ Still mode retrieves one image and freezes image retrieval. This image can be re
 During still the image can be clicked to show the temperature on the clicked position. In interpolation modes the nearest measured point is selected and displayed. The measured temperature is displayed below the scale in yellow preceded by a circle. 
 
 ### power on/off
+Starts and stops image rendering. In power off mode the sensor is put in sleep mode.
+During power off only the scale is displayed.
 
-
-
-
-
-
-
+### temperature / color scale
 A key item in the camera function is the mapping of temperature to color.
 A series of colors have been selected to represent a set of temperatures from low to high.
 The temperatures related to the colors can be chosen depending on the temperature range being measured.
 The color scale has 8 colors. The lowest color (deep blue) represents al temperatures lower than the set bottom of the scale.
 The highest color (red) represents all temperatures higher than the set top of the scale. 
 
-### scale ▲▼
-
-
-**Setting the scale<br>**
-The scale △ and scale ▽ buttons set the temperature for the bottom of the scale. This is shown in display as "scale▽ ..°C"<br>
-The scale ▲ and scale ▼ buttons set the temperature for the top of the scale. This is shown in display as "scale▲ ..°C"
-
-### On /Off
-In off position the sensor is put in sleep mode. In this mode no images are retrieved.
-In on position the sensor measures a temperature matrix every 100 ms or every 1000 ms depending on the image mode.
-
-### Raw image mode
-In raw mode only the temperatures measured directly by the sensor are displayed in a 8x8 pixel format.
-In this mode about 10 frames per second can be shown. The values read from the sensor are unfiltered and can show noise.
-
-### Interpolated 29x29 image mode
-In this interpolated mode the temperatures measured by the sensor are interpolated by the microcontroller to scale up to 29x29 pixels.
-As a result more calculations are needed and more pixels need to be written to the panel. This results in a slower framerate of about 1fps.
-At the same time this allows to use the sensors average functionality creating a rolling average over 10 measurements (for each pixel).
-
-### Interpolated 64x64 image mode
-In this interpolated mode the temperatures measured by the sensor are interpolated by the microcontroller to scale up to 64x64 pixels.
-The result is of course a more fine grained picture but also a slower rendering which drops to about 0.25 fps (1 frame per 4 seconds)<br>
-
 ### High ▲ and Low ▽ temperature
-In the Graph panel the highest and lowest values measured in each frame are displayed on the top respectively the bottom of the graph pane.
+In the Graph panel the highest and lowest values measured in each frame are displayed on the top respectively the bottom of the scale.
 
-
+### circle ⚪ temperature
+Displayed directly below the scale the circle temperature (⚪..°C) is displayed. In rendering this circle is placed in center position. 
+This position can be changed in still mode to select any measured point in the display. _see: still_.
 
 
 
 ### Hold image
-The hold button is a VirtualPanel native button. It prevents graph data being rendered on the graph pane. It does not stop the data being sent.
+The hold button is a VirtualPanel native button. It prevents graph data being rendered on the graph pane. It does not stop the data being sent.<br>
+To retrieve a single static image use still mode instead.
 
 ### Save image
 The save button is a VirtualPanel native button. It saves whatever is displayed in the graph pane to a png image.
