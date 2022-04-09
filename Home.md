@@ -41,7 +41,7 @@ The latter is unfortunately quite slow.
 ### With Nano
 I built a very simple unit with just a (fero) printboard as chassis (no casing) which made it easier to handle.<br>
 You can probably think of a more robust and even handier construction but this was good enough for me.<br>
-![IMG_20220409_160002s](https://user-images.githubusercontent.com/21175753/162578208-2196ea3d-4164-4c7b-9a58-b11da7f58b08.png)<br>
+![IMG_20220409_160002ss](https://user-images.githubusercontent.com/21175753/162578349-5304e769-370f-4a41-b317-d4bc09ba51c4.png)<br>
 
 **Manual/Quick reference:** https://github.com/JaapDanielse/AMG8833-Thermal-Camera/wiki/Reference<br>
 **Building instructions:** https://github.com/JaapDanielse/AMG8833-Thermal-Camera/wiki/Build<br>
