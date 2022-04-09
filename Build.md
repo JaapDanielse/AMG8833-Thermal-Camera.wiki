@@ -46,7 +46,7 @@ It is intended as a generic UI for Arduino experiments and prototyping so it can
 See the VirtualPanel documentation: [https://github.com/JaapDanielse/VirtualPanel/wiki](https://github.com/JaapDanielse/VirtualPanel/wiki) <br>
 
 Because VirtualPanel is not "just" a library but contains an executable too and therefore it cannot be installed via the ide but must be installed manually:
-* **Download** the **VirtualPanel** release zip from [https://github.com/JaapDanielse/VirtualPanel/releases](https://github.com/JaapDanielse/VirtualPanel/releases) (V1.5.0 or later).
+* **Download** the **VirtualPanel** release zip from [https://github.com/JaapDanielse/VirtualPanel/releases](https://github.com/JaapDanielse/VirtualPanel/releases) (V1.5.1 or later).
 * Open the zip and **add** the **VirtualPanel and ArduinoPort** folders **to** the **Documents\Arduino\libraries** folder.
 * Add the VirtualPanelExe folder to the **Documents\Arduino** folder.
 
