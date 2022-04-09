@@ -38,7 +38,9 @@ On the plus side I could set the sensor in its 1fps mode which implements a roll
 From the first implementation I created a more generic one which is used for both 29 x 29 pixels and 64 x 64 pixels (which is the maximum achievable).
 The latter is unfortunately quite slow.
 
-
+### With Nano
+I built a very simple unit with just a (fero) printboard as chassis (no casing) which made it easier to handle.<br>
+![IMG_20220409_160002](https://us### Nano er-images.githubusercontent.com/21175753/162577918-25adc915-be69-4532-bf22-49874513ee4d.png)<br>
 
 **Manual/Quick reference:** https://github.com/JaapDanielse/AMG8833-Thermal-Camera/wiki/Reference<br>
 **Building instructions:** https://github.com/JaapDanielse/AMG8833-Thermal-Camera/wiki/Build<br>
