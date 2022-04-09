@@ -1,5 +1,5 @@
 # AMG8833 Thermal Camera
-![AMG8833 collageS](https://user-images.githubusercontent.com/21175753/159139045-22b430cf-23b4-422e-9d36-c9f60b601df4.jpg)
+![AMG8833ThermalCamera](https://user-images.githubusercontent.com/21175753/162577038-296738ab-3899-42c3-b567-b3f3f2df78f3.png)
 <br>
 
 ### AMG8833 Module
