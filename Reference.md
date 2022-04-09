@@ -4,6 +4,10 @@ _AMG8833_ThermalCamera.ino_
 ![AMG8833 panel reference](https://user-images.githubusercontent.com/21175753/162569682-d8890ae6-3342-40f4-8488-7501d7b9c16e.png)<br>
 <br>
 ## Reference
+### AMG8833 Sensor
+The AMG8833 Grid-EYE sensor measures temperatures in 8x8 pixels with a 60° image view angle. The specified temperature range runs from -20°C to +140°C.
+The accuracy varies over this range and is also dependent on the operating temperature as indicated by the thermistor ref. temp. _See: Panasonic documentation linked below_.
+
 ### thermistor ref.
 The sensor has a thermistor that measures the sensor (abmbient) temperature. This value is displayed on the main screen. The thermistor temperature is used in the sensor to determine the values measured. The accuracy of measurements is dependent on this temperature. _See: Panasonic documentation linked below_.
 
