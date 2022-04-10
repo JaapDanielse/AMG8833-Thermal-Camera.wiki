@@ -1,6 +1,8 @@
 # AMG8833 Thermal Camera
 ![AMG8833ThermalCamera](https://user-images.githubusercontent.com/21175753/162577038-296738ab-3899-42c3-b567-b3f3f2df78f3.png)
 <br>
+AMG8833 Thermal Camera
+Based on the AMG8833 Grid-EYE sensor by Panasonic I built a simple thermal camera by hooking up the sensor module to an Arduino Uno (4 wires). Using VirtualPanel as display and control panel it was easy to build a usable camera. Part of the challenge was to make this work on a ATMega328 (Uno, Nano) which has limited memory and processing power. I think I succeeded although the frame rate could be better.
 
 ### AMG8833 Module
 The AMG8833 Grid-EYE is a low cost infrared sensor array developed by Panasonic.
@@ -38,9 +40,8 @@ On the plus side I could set the sensor in its 1fps mode which implements a roll
 From the first implementation I created a more generic one which is used for both 29 x 29 pixels and 64 x 64 pixels (which is the maximum achievable).
 The latter is unfortunately quite slow.
 
-### With Nano
-I built a very simple unit with just a (fero) printboard as chassis (no casing) which made it easier to handle.<br>
-You can probably think of a more robust and even handier construction but this was good enough for me.<br>
+### Simple build
+I started with a simple hookup to an Uno but later I built a very simple unit with just a (fero) printboard as chassis (no casing) which made it easier to handle. You can probably think of a more robust and even handier construction but this was good enough for me.
 ![IMG_20220409_160002ss](https://user-images.githubusercontent.com/21175753/162578349-5304e769-370f-4a41-b317-d4bc09ba51c4.png)<br>
 
 **Manual/Quick reference:** https://github.com/JaapDanielse/AMG8833-Thermal-Camera/wiki/Reference<br>
