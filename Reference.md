@@ -68,8 +68,8 @@ The highest color (red) represents all temperatures higher than the set top of t
 ### High ▲ and Low ▽ temperature
 In the Graph panel the highest and lowest values measured in each frame are displayed on the top respectively the bottom of the scale.
 
-### Circle ⚪ temperature
-Displayed directly below the scale the circle temperature (⚪..°C) is displayed. In rendering this circle is placed in center position. 
+### Circle ◯ temperature
+Displayed directly below the scale the circle temperature (◯..°C) is displayed. In rendering this circle is placed in center position. 
 This position can be changed in still mode to select any measured point in the display using point-click. _see: still_. <br><br>
 ![PanelOneGraphImage  inerp 64x64 circle](https://user-images.githubusercontent.com/21175753/162574525-33025bf7-5812-4494-a42f-bda99356a3f3.png)<br>
 _circle in a selected position (still mode)_<br>
