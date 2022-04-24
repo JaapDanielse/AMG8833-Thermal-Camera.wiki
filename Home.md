@@ -37,7 +37,7 @@ _Interpolation strategy_<br>
 This was surprisingly a big improvement but as a consequence the frame rate dropped significantly from about 10fps to 1fps.
 This is largely to blame on the limited processing power of the UNO and the VirtualPanel protocol being not (yet) optimized for streaming data.
 On the plus side I could set the sensor in its 1fps mode which implements a rolling average.
-From the first implementation I created a more generic one which is used for both 29 x 29 pixels and 64 x 64 pixels (which is the maximum achievable).
+From the first implementation I created a more generic one which is used for both 29 x 29 pixels and 64 x 64 pixels (which is the maximum achievable given the memory constrains).
 The latter is unfortunately quite slow.
 
 ### Simple build
