@@ -42,6 +42,7 @@ The latter is unfortunately quite slow.
 
 ### Simple build
 I started with a simple hookup to an Uno but later I built a very simple unit with just a (fero) printboard as chassis (no casing) which made it easier to handle. You can probably think of a more robust and even handier construction but this was good enough for me.
+
 ![IMG_20220409_160002ss](https://user-images.githubusercontent.com/21175753/162578349-5304e769-370f-4a41-b317-d4bc09ba51c4.png)<br>
 
 **Manual/Quick reference:** https://github.com/JaapDanielse/AMG8833-Thermal-Camera/wiki/Reference<br>
